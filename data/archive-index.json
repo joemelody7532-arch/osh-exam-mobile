@@ -1,8 +1,19 @@
 {
-  "checked_at": "2026-12-31T09:28:24+00:00",
+  "checked_at": "2027-01-01T09:48:46+00:00",
   "sources_checked": 2,
-  "new_links": 0,
+  "new_links": 1,
   "entries": [
+    {
+      "year": 2027,
+      "roc_year": 116,
+      "certificate": "22200",
+      "session": null,
+      "category": "學科",
+      "title": "116年 學科試題",
+      "publisher": "職安一點通公開索引（外部 PDF）",
+      "url": "https://www.osh-soeasy.com/files/22200_-職業安全衛生管理學科.pdf",
+      "source_type": "public_reference_link"
+    },
     {
       "year": 2026,
       "roc_year": 115,
